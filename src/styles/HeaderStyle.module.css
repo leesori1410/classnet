@@ -1,0 +1,21 @@
+.head {
+  width: 100%;
+  height: 60px;
+  background-color: #FFFCE9;
+  display: flex;
+  justify-content: center;
+}
+
+ul {
+  width: 50%;
+  max-width: 400px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+ul > li {
+  padding: 7px 15px;
+  cursor: pointer;
+}
